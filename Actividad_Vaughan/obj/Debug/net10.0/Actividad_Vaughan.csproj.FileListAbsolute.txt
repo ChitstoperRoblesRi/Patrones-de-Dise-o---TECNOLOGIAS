@@ -1,0 +1,15 @@
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Vaughan\bin\Debug\net10.0\Actividad_Vaughan.exe
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Vaughan\bin\Debug\net10.0\Actividad_Vaughan.deps.json
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Vaughan\bin\Debug\net10.0\Actividad_Vaughan.runtimeconfig.json
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Vaughan\bin\Debug\net10.0\Actividad_Vaughan.dll
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Vaughan\bin\Debug\net10.0\Actividad_Vaughan.pdb
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Vaughan\obj\Debug\net10.0\Actividad_Vaughan.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Vaughan\obj\Debug\net10.0\Actividad_Vaughan.AssemblyInfoInputs.cache
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Vaughan\obj\Debug\net10.0\Actividad_Vaughan.AssemblyInfo.cs
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Vaughan\obj\Debug\net10.0\Actividad_Vaughan.csproj.CoreCompileInputs.cache
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Vaughan\obj\Debug\net10.0\Actividad_Vaughan.sourcelink.json
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Vaughan\obj\Debug\net10.0\Actividad_Vaughan.dll
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Vaughan\obj\Debug\net10.0\refint\Actividad_Vaughan.dll
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Vaughan\obj\Debug\net10.0\Actividad_Vaughan.pdb
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Vaughan\obj\Debug\net10.0\Actividad_Vaughan.genruntimeconfig.cache
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Vaughan\obj\Debug\net10.0\ref\Actividad_Vaughan.dll

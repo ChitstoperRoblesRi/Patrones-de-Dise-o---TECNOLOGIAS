@@ -1,0 +1,15 @@
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Rafa\bin\Debug\net10.0\Actividad_Rafa.exe
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Rafa\bin\Debug\net10.0\Actividad_Rafa.deps.json
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Rafa\bin\Debug\net10.0\Actividad_Rafa.runtimeconfig.json
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Rafa\bin\Debug\net10.0\Actividad_Rafa.dll
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Rafa\bin\Debug\net10.0\Actividad_Rafa.pdb
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Rafa\obj\Debug\net10.0\Actividad_Rafa.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Rafa\obj\Debug\net10.0\Actividad_Rafa.AssemblyInfoInputs.cache
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Rafa\obj\Debug\net10.0\Actividad_Rafa.AssemblyInfo.cs
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Rafa\obj\Debug\net10.0\Actividad_Rafa.csproj.CoreCompileInputs.cache
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Rafa\obj\Debug\net10.0\Actividad_Rafa.sourcelink.json
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Rafa\obj\Debug\net10.0\Actividad_Rafa.dll
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Rafa\obj\Debug\net10.0\refint\Actividad_Rafa.dll
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Rafa\obj\Debug\net10.0\Actividad_Rafa.pdb
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Rafa\obj\Debug\net10.0\Actividad_Rafa.genruntimeconfig.cache
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Rafa\obj\Debug\net10.0\ref\Actividad_Rafa.dll

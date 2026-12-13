@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Actividad_Vaughan")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b01a76db42189856041bc04ba8283bc9fbdb1030")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+138d8d869183c42f81e68b67b4050518f993529e")]
 [assembly: System.Reflection.AssemblyProductAttribute("Actividad_Vaughan")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Actividad_Vaughan")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

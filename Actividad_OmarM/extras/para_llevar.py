@@ -1,0 +1,9 @@
+from extras.extra_taco import ExtraTaco
+
+class ParaLlevar(ExtraTaco):
+
+    def descripcion(self) -> str:
+        return self._taco.descripcion() + " + ParaLlevar"
+
+    def precio(self) -> float:
+        return self._taco.precio() + 5

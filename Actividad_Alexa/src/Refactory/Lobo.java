@@ -1,0 +1,2 @@
+package Refactory;
+public class Lobo extends Enemigo{ public Lobo(){super("Lobo", 100, 50);} public void atacar(){System.out.println("El lobo te muerde y quita : " + this.ataque + " puntos de vida");}}

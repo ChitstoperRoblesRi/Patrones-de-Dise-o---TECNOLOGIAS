@@ -1,0 +1,15 @@
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Diony\bin\Debug\net10.0\Actividad_Diony.exe
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Diony\bin\Debug\net10.0\Actividad_Diony.deps.json
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Diony\bin\Debug\net10.0\Actividad_Diony.runtimeconfig.json
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Diony\bin\Debug\net10.0\Actividad_Diony.dll
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Diony\bin\Debug\net10.0\Actividad_Diony.pdb
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Diony\obj\Debug\net10.0\Actividad_Diony.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Diony\obj\Debug\net10.0\Actividad_Diony.AssemblyInfoInputs.cache
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Diony\obj\Debug\net10.0\Actividad_Diony.AssemblyInfo.cs
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Diony\obj\Debug\net10.0\Actividad_Diony.csproj.CoreCompileInputs.cache
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Diony\obj\Debug\net10.0\Actividad_Diony.sourcelink.json
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Diony\obj\Debug\net10.0\Actividad_Diony.dll
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Diony\obj\Debug\net10.0\refint\Actividad_Diony.dll
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Diony\obj\Debug\net10.0\Actividad_Diony.pdb
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Diony\obj\Debug\net10.0\Actividad_Diony.genruntimeconfig.cache
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Diony\obj\Debug\net10.0\ref\Actividad_Diony.dll

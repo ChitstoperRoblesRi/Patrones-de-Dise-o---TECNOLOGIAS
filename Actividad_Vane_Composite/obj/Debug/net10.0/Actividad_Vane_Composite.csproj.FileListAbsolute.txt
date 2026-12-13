@@ -1,0 +1,15 @@
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Vane_Composite\obj\Debug\net10.0\Actividad_Vane_Composite.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Vane_Composite\obj\Debug\net10.0\Actividad_Vane_Composite.AssemblyInfoInputs.cache
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Vane_Composite\obj\Debug\net10.0\Actividad_Vane_Composite.AssemblyInfo.cs
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Vane_Composite\obj\Debug\net10.0\Actividad_Vane_Composite.csproj.CoreCompileInputs.cache
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Vane_Composite\obj\Debug\net10.0\Actividad_Vane_Composite.sourcelink.json
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Vane_Composite\bin\Debug\net10.0\Actividad_Vane_Composite.exe
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Vane_Composite\bin\Debug\net10.0\Actividad_Vane_Composite.deps.json
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Vane_Composite\bin\Debug\net10.0\Actividad_Vane_Composite.runtimeconfig.json
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Vane_Composite\bin\Debug\net10.0\Actividad_Vane_Composite.dll
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Vane_Composite\bin\Debug\net10.0\Actividad_Vane_Composite.pdb
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Vane_Composite\obj\Debug\net10.0\Actividad_Vane_Composite.dll
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Vane_Composite\obj\Debug\net10.0\refint\Actividad_Vane_Composite.dll
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Vane_Composite\obj\Debug\net10.0\Actividad_Vane_Composite.pdb
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Vane_Composite\obj\Debug\net10.0\Actividad_Vane_Composite.genruntimeconfig.cache
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Vane_Composite\obj\Debug\net10.0\ref\Actividad_Vane_Composite.dll

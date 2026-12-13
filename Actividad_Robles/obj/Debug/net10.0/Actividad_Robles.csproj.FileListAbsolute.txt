@@ -1,0 +1,15 @@
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Robles\bin\Debug\net10.0\Actividad_Robles.exe
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Robles\bin\Debug\net10.0\Actividad_Robles.deps.json
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Robles\bin\Debug\net10.0\Actividad_Robles.runtimeconfig.json
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Robles\bin\Debug\net10.0\Actividad_Robles.dll
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Robles\bin\Debug\net10.0\Actividad_Robles.pdb
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Robles\obj\Debug\net10.0\Actividad_Robles.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Robles\obj\Debug\net10.0\Actividad_Robles.AssemblyInfoInputs.cache
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Robles\obj\Debug\net10.0\Actividad_Robles.AssemblyInfo.cs
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Robles\obj\Debug\net10.0\Actividad_Robles.csproj.CoreCompileInputs.cache
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Robles\obj\Debug\net10.0\Actividad_Robles.sourcelink.json
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Robles\obj\Debug\net10.0\Actividad_Robles.dll
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Robles\obj\Debug\net10.0\refint\Actividad_Robles.dll
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Robles\obj\Debug\net10.0\Actividad_Robles.pdb
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Robles\obj\Debug\net10.0\Actividad_Robles.genruntimeconfig.cache
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Robles\obj\Debug\net10.0\ref\Actividad_Robles.dll

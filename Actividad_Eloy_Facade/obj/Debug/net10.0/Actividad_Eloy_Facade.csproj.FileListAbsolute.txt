@@ -1,0 +1,15 @@
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Eloy_Facade\bin\Debug\net10.0\Actividad_Eloy_Facade.exe
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Eloy_Facade\bin\Debug\net10.0\Actividad_Eloy_Facade.deps.json
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Eloy_Facade\bin\Debug\net10.0\Actividad_Eloy_Facade.runtimeconfig.json
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Eloy_Facade\bin\Debug\net10.0\Actividad_Eloy_Facade.dll
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Eloy_Facade\bin\Debug\net10.0\Actividad_Eloy_Facade.pdb
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Eloy_Facade\obj\Debug\net10.0\Actividad_Eloy_Facade.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Eloy_Facade\obj\Debug\net10.0\Actividad_Eloy_Facade.AssemblyInfoInputs.cache
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Eloy_Facade\obj\Debug\net10.0\Actividad_Eloy_Facade.AssemblyInfo.cs
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Eloy_Facade\obj\Debug\net10.0\Actividad_Eloy_Facade.csproj.CoreCompileInputs.cache
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Eloy_Facade\obj\Debug\net10.0\Actividad_Eloy_Facade.sourcelink.json
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Eloy_Facade\obj\Debug\net10.0\Actividad_Eloy_Facade.dll
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Eloy_Facade\obj\Debug\net10.0\refint\Actividad_Eloy_Facade.dll
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Eloy_Facade\obj\Debug\net10.0\Actividad_Eloy_Facade.pdb
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Eloy_Facade\obj\Debug\net10.0\Actividad_Eloy_Facade.genruntimeconfig.cache
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Eloy_Facade\obj\Debug\net10.0\ref\Actividad_Eloy_Facade.dll

@@ -1,0 +1,15 @@
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Diana\bin\Debug\net10.0\Actividad_Diana.exe
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Diana\bin\Debug\net10.0\Actividad_Diana.deps.json
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Diana\bin\Debug\net10.0\Actividad_Diana.runtimeconfig.json
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Diana\bin\Debug\net10.0\Actividad_Diana.dll
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Diana\bin\Debug\net10.0\Actividad_Diana.pdb
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Diana\obj\Debug\net10.0\Actividad_Diana.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Diana\obj\Debug\net10.0\Actividad_Diana.AssemblyInfoInputs.cache
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Diana\obj\Debug\net10.0\Actividad_Diana.AssemblyInfo.cs
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Diana\obj\Debug\net10.0\Actividad_Diana.csproj.CoreCompileInputs.cache
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Diana\obj\Debug\net10.0\Actividad_Diana.sourcelink.json
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Diana\obj\Debug\net10.0\Actividad_Diana.dll
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Diana\obj\Debug\net10.0\refint\Actividad_Diana.dll
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Diana\obj\Debug\net10.0\Actividad_Diana.pdb
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Diana\obj\Debug\net10.0\Actividad_Diana.genruntimeconfig.cache
+C:\Users\roble\OneDrive\Desktop\Patrones de Diseño\Actividad_Diana\obj\Debug\net10.0\ref\Actividad_Diana.dll

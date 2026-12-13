@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Actividad_Rafa")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c74539d4ba17fbcc763a307d4244371ee882edc9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b01a76db42189856041bc04ba8283bc9fbdb1030")]
 [assembly: System.Reflection.AssemblyProductAttribute("Actividad_Rafa")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Actividad_Rafa")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
